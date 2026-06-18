@@ -9,7 +9,7 @@ from pathlib import Path
 # 150 char overlap prevents cutting mid-sentence at boundaries
 CHUNK_SIZE = 700
 CHUNK_OVERLAP = 150
-PDF_PATH = Path("backend/data/AWS Customer Agreement.pdf")
+PDF_PATH = Path("backend/data/awsagreement.pdf")
 CHROMA_PATH = "backend/chroma_store"
 COLLECTION_NAME = "aws_agreement"
 
