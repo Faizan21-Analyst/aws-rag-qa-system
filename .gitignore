@@ -1,0 +1,22 @@
+# Environment
+env/
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Database
+*.db
+backend/rag_logs.db
+
+# ChromaDB vector store (regenerated via /ingest)
+backend/chroma_store/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
